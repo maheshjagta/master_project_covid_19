@@ -1,117 +1,124 @@
-# covid-19-data-analysis-eda
-Exploratory Data Analysis (EDA) of COVID-19 data using Python: data cleaning, outlier treatment, and univariate, bivariate and multivariate analysis with visual insights.
+# 🦠 COVID-19 Data Analysis | EDA + SQL + Machine Learning
 
+## 📖 About the Project
 
-🦠 COVID-19 Patient Data Analysis
+This project focuses on analyzing COVID-19 patient data using **Exploratory Data Analysis (EDA), SQL, and Machine Learning**.
 
-📖 About the Project
+The project transforms raw COVID-19 data into meaningful insights through data cleaning, statistical analysis, SQL queries, data visualization, and machine learning techniques.
 
-This project is an Exploratory Data Analysis (EDA) of COVID-19 data from 10 countries. It uses Python in a Jupyter Notebook to clean the data, handle unusual values, and draw visual insights about cases, deaths, recoveries, vaccination and risk level.
+The analysis covers COVID-19 cases, deaths, recoveries, active cases, vaccination, and risk levels across 10 countries.
 
-🎯 Goal
+## 🎯 Project Objectives
 
-The aim is to turn raw, messy COVID-19 records into a clean, understandable dataset. Along the way, the analysis looks at how the numbers are spread, how they compare across countries, and how they relate to each other.
+- Clean and preprocess raw COVID-19 data.
+- Perform detailed Exploratory Data Analysis (EDA).
+- Analyze COVID-19 trends using SQL queries.
+- Identify patterns and relationships between different variables.
+- Explore Machine Learning techniques for risk prediction.
 
-📂 About the Dataset
+## 📂 Dataset Information
 
-   Size: 1,100 records and 8 columns
+- **Total Records:** 1,100
+- **Total Columns:** 8
+- **Countries:** 10
 
-   Coverage: 10 countries
+**Dataset Columns:**
+- Date
+- Country
+- Cases
+- Deaths
+- Recovered
+- Active
+- Vaccine
+- Risk
 
-  Columns: Date, Country, Cases, Deaths, Recovered, Active, Vaccine and Risk
+## 🛠️ Technologies Used
 
-  Risk: a simple Yes/No indicator
+| Tool | Purpose |
+|---|---|
+| Python | Data analysis |
+| Pandas | Data cleaning |
+| NumPy | Numerical operations |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| MySQL | SQL data analysis |
+| Scikit-learn | Machine Learning |
+| Jupyter Notebook | Development environment |
 
-  Quality: no duplicate records, but a few missing values
-  
+## 🔍 1. Exploratory Data Analysis (EDA)
 
+Performed detailed analysis using Python.
 
+**Data Cleaning:**
+- Checked missing values and duplicate records.
+- Handled missing values using Median and Mode.
+- Detected and treated outliers using the IQR method.
+- Exported the cleaned dataset.
 
-🛠️ Tools Used
+**Data Analysis:**
+- Univariate Analysis
+- Bivariate Analysis
+- Multivariate Analysis
+- Correlation Heatmap
+- Boxplots and Distribution Analysis
 
+## 🗄️ 2. SQL Data Analysis
 
-    🐼 Pandas for loading and cleaning the data
+Used MySQL to answer 10 important business questions.
 
-    🔢 NumPy for numerical operations
+**SQL Concepts Used:**
+- SELECT and WHERE
+- GROUP BY and ORDER BY
+- Aggregate Functions (SUM, AVG, COUNT)
+- Subqueries
+- HAVING
+- LIMIT
 
-    📊 Matplotlib and Seaborn for charts and visualizations
+**Key Analysis:**
+- Country with the highest COVID-19 cases.
+- Country with the lowest total deaths.
+- Worldwide cases, deaths, and recoveries.
+- Top 5 countries with the most active cases.
+- Risk-level analysis.
+- Comparison of recovered and active cases.
 
-    📓 Jupyter Notebook as the working environment
+## 🤖 3. Machine Learning
 
-    🔄 What Was Done, Step by Step
-    
+Machine Learning is used to explore predictive analysis based on COVID-19 patient data.
 
-1. 🔍 Understanding the data
+**Planned ML Workflow:**
+- Feature selection
+- Data preprocessing
+- Train-test splitting
+- Model training
+- Model evaluation
+- Risk prediction
 
+**Goal:** Explore whether patient and COVID-19-related features can help predict risk levels.
 
-    I checked the first and last rows, the number of rows and columns, column names, data types and a statistical summary (average, minimum, maximum and so on).
+*Add your actual algorithm names and evaluation results here after completing model training.*
 
+## 💡 Key Insights
 
-3. 🧹 Cleaning the data
+- COVID-19 cases and deaths vary across countries.
+- Active cases show different patterns across risk categories.
+- Data cleaning helps improve data quality.
+- SQL makes country-wise analysis easier.
+- Machine Learning can help explore patterns for risk prediction.
 
+## 🔮 Future Scope
 
-     Missing values were found in three columns, 8 each: Country, Recovered and Vaccine.
+- Build an interactive Streamlit dashboard.
+- Improve Machine Learning model performance.
+- Perform time-series analysis.
+- Explore vaccination impact.
+- Deploy the prediction model.
 
-     Missing numbers were filled with the median, and the missing country was filled with the most common one.
+## 🎓 Skills Demonstrated
 
-     No rows were deleted, and no duplicate records were found.
+Python | SQL | MySQL | EDA | Data Cleaning | Data Visualization | Statistics | Machine Learning | Data Analysis
 
+---
 
-3. 📦 Handling outliers
+**This project represents my learning journey in Data Analytics and Machine Learning.** 🚀
 
-   
-     Boxplots showed extreme values in the Active cases column.
-     These were limited to a maximum cap of about 415,000, calculated with the IQR method, so very large values don't distort the analysis
-
-4. 📊 Single-variable analysis
-
-   
-    I studied each column on its own: the spread of Cases, Deaths, Recovered and Active, the number of records per country, and the balance between risk "Yes" and "No".
-
-6. 📈 Two-variable analysis
-
- 
-    I compared Cases with Deaths, Cases with Active cases, Active cases across countries, and Active cases by risk category.
-
-8. 🔗 Multi-variable analysis
-
-
-    Cases and Deaths were compared again with Risk shown as colour.
-   
-     A correlation heatmap showed how strongly Cases, Deaths, Recovered and Active move together.
-
-
-7. 💾 Saving the result
-
-      The cleaned dataset was exported as a new file, ready for future analysis or machine learning.
-
-💡 Key Takeaways
-
-   ✅ The data was cleaned without losing any records.
-
-   📦 Active cases had extreme values that needed controlling.
-
-   🌍 The data covers 10 countries, so country-to-country comparison is possible.
-
-   ⚠️ Risk is a Yes/No feature, which could be used to build a prediction model later.
-
-   🔗 The correlation heatmap shows how the main COVID-19 measures are connected.
-
-
-🔮 Future Scope
-
-    📅 Time-based trend analysis using the Date column
-
-    🤖 A machine learning model to predict risk
-
-   📉 Death rate and recovery rate for each country
-
-   💉 The effect of vaccination on deaths and active cases
-
-   🗺️ Interactive dashboards, for example with Power BI or Streamlit
-
-
-
-🎓 Skills Demonstrated
-
-      Data cleaning, missing value handling, outlier detection, data visualization, statistical thinking and storytelling with data.
