@@ -93,6 +93,16 @@ Machine Learning is used to explore predictive analysis based on COVID-19 patien
 - Model training
 - Model evaluation
 - Risk prediction
+- 
+## 🚀 Live Demo
+
+Check out my deployed COVID-19 Risk Prediction Machine Learning application:
+
+**Live App:** https://masterprojectcovid19-x8cwa9xmaatzwn8mkcfgfr.streamlit.app/
+
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, Streamlit, Machine Learning.
+
+**Models:** Logistic Regression, Decision Tree, Random Forest, Gradient Boosting.
 
 **Goal:** Explore whether patient and COVID-19-related features can help predict risk levels.
 
